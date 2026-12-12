@@ -13,6 +13,14 @@ Awarded 1st Place at Google's AI Agent Lab Hackathon 2026. A dynamic, LangGraph-
 
 ---
 
+## Product walkthrough
+
+[![Watch the 1:11 Antigravity Agent Tracer walkthrough](assets/agent-tracer-promo-poster.jpg)](https://elim316.github.io/video/agent-tracer-film.mp4)
+
+[Watch in repository (assets/agent-tracer-promo.mp4)](assets/agent-tracer-promo.mp4) | [Open cinema player on portfolio](https://elim316.github.io/#showcase-agent-tracer) | [Try the live browser sandbox](https://elim316.github.io/sandbox/agent-tracer/)
+
+---
+
 ## Quick Start & Installation
 
 ### 1. Clone the Plugin into Your Antigravity Plugins Directory
@@ -214,7 +222,10 @@ agent-tracer/
 ├── plugin.json                 # Antigravity plugin manifest (name, version, sidecar mount)
 ├── README.md                   # Quick Start, enablement guide, architecture diagrams & legends
 ├── assets/
-│   └── hero.png                # Banner graphic
+│   ├── hero.png                      # Banner graphic
+│   ├── logo.svg                      # Agent Tracer orbital emblem
+│   ├── agent-tracer-promo.mp4        # Compressed 1080p walkthrough (5.8 MB)
+│   └── agent-tracer-promo-poster.jpg # Clickable video preview poster
 └── sidecars/
     └── tracer/
         ├── sidecar.json        # Sidecar launcher config (runs python3 server.py)
